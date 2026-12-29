@@ -39,7 +39,7 @@ export function LoginForm({
       <Stack spacing="lg">
         <Stack spacing="xs">
           <Heading as="h1" size="lg">
-            GachaMap 어드민
+            Gachavi 어드민
           </Heading>
           <Text size="sm" color="muted">
             운영자 계정으로 로그인하세요.
@@ -60,7 +60,7 @@ export function LoginForm({
             id="email"
             type="email"
             autoComplete="username"
-            placeholder="ops@gachamap.io"
+            placeholder="ops@gachavi.io"
             {...register('email')}
           />
           {errors.email ? (

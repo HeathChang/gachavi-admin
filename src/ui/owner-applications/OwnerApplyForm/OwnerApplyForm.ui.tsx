@@ -51,7 +51,7 @@ export function OwnerApplyForm({ onSubmit, isSubmitting, errorMessage }: OwnerAp
             매장 관리자 신청
           </Heading>
           <Text size="sm" color="muted">
-            가챠맵에 있는 내 매장의 정보, 상품, 가격을 직접 관리할 수 있습니다. 확인한 뒤 연락드립니다.
+            가챠비에 있는 내 매장의 정보, 상품, 가격을 직접 관리할 수 있습니다. 확인한 뒤 연락드립니다.
           </Text>
         </Stack>
         {errorMessage ? (

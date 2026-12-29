@@ -5,7 +5,7 @@ export const MOCK_AUDIT_LOGS: AdminAuditLog[] = [
   {
     auditId: 'audit-001',
     adminId: 'admin-001',
-    adminEmail: 'ops@gachamap.io',
+    adminEmail: 'ops@gachavi.io',
     adminName: '운영자',
     action: 'announcement.update',
     targetType: 'announcement',
@@ -21,7 +21,7 @@ export const MOCK_AUDIT_LOGS: AdminAuditLog[] = [
   {
     auditId: 'audit-002',
     adminId: 'admin-001',
-    adminEmail: 'ops@gachamap.io',
+    adminEmail: 'ops@gachavi.io',
     adminName: '운영자',
     action: 'tag.create',
     targetType: 'tag',
@@ -36,7 +36,7 @@ export const MOCK_AUDIT_LOGS: AdminAuditLog[] = [
   {
     auditId: 'audit-003',
     adminId: 'admin-002',
-    adminEmail: 'cs@gachamap.io',
+    adminEmail: 'cs@gachavi.io',
     adminName: 'CS담당',
     action: 'inquiry.answer',
     targetType: 'inquiry',
@@ -52,7 +52,7 @@ export const MOCK_AUDIT_LOGS: AdminAuditLog[] = [
   {
     auditId: 'audit-004',
     adminId: 'admin-001',
-    adminEmail: 'ops@gachamap.io',
+    adminEmail: 'ops@gachavi.io',
     adminName: '운영자',
     action: 'tag.delete',
     targetType: 'tag',

@@ -73,7 +73,7 @@ export function AdminUserForm({
           <Input
             label="이메일"
             type="email"
-            placeholder="operator@gotchamap.kr"
+            placeholder="operator@gachavi.kr"
             required
             error={errors.email?.message}
             {...register('email')}

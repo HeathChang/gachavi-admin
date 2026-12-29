@@ -1,4 +1,4 @@
-// gotcha-map-policy §2: admin(전권) / staff(중앙 운영) / member(매장 점주).
+// gachavi-policy §2: admin(전권) / staff(중앙 운영) / member(매장 점주).
 // member 는 운영 역할이며 소비자 회원(앱 user)과 다르다.
 export type AdminRole = 'admin' | 'staff' | 'member';
 
@@ -12,7 +12,7 @@ export interface AdminUser {
   createdAt: string;
 }
 
-// 백엔드 (gachamap-be src/services/admin.service.ts) 응답 shape 와 1:1 매칭.
+// 백엔드 (gachavi-be src/services/admin.service.ts) 응답 shape 와 1:1 매칭.
 export interface AdminSession {
   user: AdminUser;
   accessToken: string;

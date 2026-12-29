@@ -1,6 +1,6 @@
-# gachamap 어드민 콘솔(Next.js) 이미지.
+# gachavi 어드민 콘솔(Next.js) 이미지.
 # NEXT_PUBLIC_* 값은 빌드할 때 화면 코드에 박힌다. 환경(스테이징/운영)마다 따로 빌드한다.
-# 빌드: docker build --build-arg NEXT_PUBLIC_API_BASE_URL=https://<api>/api/v1 -t gachamap-admin .
+# 빌드: docker build --build-arg NEXT_PUBLIC_API_BASE_URL=https://<api>/api/v1 -t gachavi-admin .
 
 FROM node:22-bookworm-slim AS build
 WORKDIR /app

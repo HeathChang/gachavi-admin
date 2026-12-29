@@ -4,7 +4,7 @@ import type { AdminSession } from '@/types/admin.types';
 // 어드민 SPA(:3000)가 별도 출처의 API(:8060)를 호출하는 구조라 교차 출처 httpOnly 쿠키 운영이 복잡하다.
 // vision §7 의 의도적 트레이드오프: access 토큰 단명 + refresh 회전 + 30분 idle 로그아웃 + 탭 종료 시 소멸으로
 // 노출 면적을 보완한다. localStorage 가 아닌 sessionStorage 를 택한 것도 영속 저장을 피하기 위함.
-const STORAGE_KEY = 'gachamap-admin-session';
+const STORAGE_KEY = 'gachavi-admin-session';
 
 export function loadStoredSession(): AdminSession | null {
   if (typeof window === 'undefined') return null;

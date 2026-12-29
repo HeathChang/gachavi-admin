@@ -2,7 +2,7 @@ import type { AdminInquiry, AdminUser } from '@/types/admin.types';
 
 export const MOCK_ADMIN_USER: AdminUser = {
   adminId: 'admin-1',
-  email: 'ops@gachamap.io',
+  email: 'ops@gachavi.io',
   name: '운영자',
   role: 'admin',
   storeId: null,

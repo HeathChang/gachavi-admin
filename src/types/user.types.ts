@@ -3,7 +3,7 @@ export type AdminUserStatus = 1 | 0 | -1;
 
 export interface AdminUser {
   userId: string;
-  /** admin·staff 에게는 BE 가 풀 노출 (gotcha-map-policy §7). */
+  /** admin·staff 에게는 BE 가 풀 노출 (gachavi-policy §7). */
   email: string;
   nickname: string;
   gender: 'M' | 'F' | null;

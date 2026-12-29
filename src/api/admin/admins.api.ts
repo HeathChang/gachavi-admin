@@ -15,7 +15,7 @@ import { MOCK_STORES } from '@/api/admin/_mock/storeMockData';
 const MOCK_STATE: AdminManagedUser[] = [
   {
     adminId: 'admin-001',
-    email: 'owner@gotchamap.kr',
+    email: 'owner@gachavi.kr',
     name: '최고 관리자',
     role: 'admin',
     storeId: null,
@@ -26,7 +26,7 @@ const MOCK_STATE: AdminManagedUser[] = [
   },
   {
     adminId: 'admin-002',
-    email: 'staff@gotchamap.kr',
+    email: 'staff@gachavi.kr',
     name: '운영팀 김OO',
     role: 'staff',
     storeId: null,
@@ -37,7 +37,7 @@ const MOCK_STATE: AdminManagedUser[] = [
   },
   {
     adminId: 'admin-003',
-    email: 'gangnam@gotchamap.kr',
+    email: 'gangnam@gachavi.kr',
     name: '강남점 점주',
     role: 'member',
     storeId: 'store-001',
