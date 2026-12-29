@@ -1,4 +1,4 @@
-# GachaMap Admin — Todo
+# Gachavi Admin — Todo
 
 > Single Source of Truth: [ruler/vision.md](ruler/vision.md)
 > 최종 갱신: 2026-06-15 — admin v1 화면 9종 전부 구현 완료 (login + inquiries + stores + tags + announcements + banners + audit-logs + users + products)
@@ -11,7 +11,7 @@
 - [x] vision.md 작성 (운영자/콘텐츠/CS 3역할, v1 In Scope, Out of Scope, 기술 제약)
 - [x] Next.js 14 App Router + TypeScript strict 스캐폴딩
 - [x] `null_ong2-design-system` + Tailwind 통합
-- [x] 폴더 구조 — `app/`, `src/{api,container,ui,types,lib}` 가챠맵 컨벤션(`*.ui.tsx`, `*.container.tsx`, `use*.ts`)
+- [x] 폴더 구조 — `app/`, `src/{api,container,ui,types,lib}` 가챠비 컨벤션(`*.ui.tsx`, `*.container.tsx`, `use*.ts`)
 - [x] TanStack Query + axios + react-hook-form + zod + dayjs 설치
 - [x] axios 인터셉터 — Bearer 자동 부착, `{data}` envelope 자동 unwrap, error → `AdminApiError`
 - [x] SessionProvider + sessionStorage 기반 세션 관리
@@ -74,7 +74,7 @@
 
 > 화면 9종 모두 완료. 남은 항목은 검증·테스트·운영 보조뿐.
 
-### 역할 재편 + 매장 가격·재고 (2026-06-15, gotcha-map-policy 기준) — 완료
+### 역할 재편 + 매장 가격·재고 (2026-06-15, gachavi-policy 기준) — 완료
 - [x] **역할 재편** — super_admin→admin, content_manager+support_staff→staff, **member(점주) 신규**. 마이그레이션 0010(enum+store_id), AdminRole/nav/PII/첫화면 재배선
 - [x] **매장 가격·재고(store_products) 편집** — BE `GET/POST/PATCH/DELETE /admin/stores/:storeId/products` (admin/staff 전 매장, member 자기 매장 `requireStoreOwnership`). 소비자 가격 비교가 실데이터로 동작
 - [x] **매장별 카탈로그 오버라이드** — `/admin/stores/:storeId/catalog` (마이그레이션 0011 `store_product_overrides`, 옵션 A). 소비자 `getStoreGachaList` 병합 노출
@@ -125,14 +125,14 @@
 brew services start mariadb
 
 # 마이그레이션 + 시드 (최초 1회 또는 새 마이그레이션 추가 시)
-cd /Users/null_ong2/Documents/heath/programming/projects/gachamap-be
+cd /Users/null_ong2/Documents/heath/programming/projects/gachavi-be
 npm run db:migrate
 npm run db:seed:admin -- --email=ops@gachamap.io --password=admin1234 --name=운영자 --role=admin
 # 점주(member) 계정은 매장 배정 필수: --role=member --store-id=<storeId> (또는 admin 로그인 후 /admins 화면에서 생성)
 
 # BE / FE dev 서버
-npm run dev          # gachamap-be → http://localhost:8060
-yarn dev             # gachamap-admin → http://localhost:3000
+npm run dev          # gachavi-be → http://localhost:8060
+yarn dev             # gachavi-admin → http://localhost:3000
 
 # 어드민 로그인
 # Email: ops@gachamap.io

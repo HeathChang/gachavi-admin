@@ -4,7 +4,7 @@ import type { AdminAnnouncement } from '@/types/announcement.types';
 export const MOCK_ANNOUNCEMENTS: AdminAnnouncement[] = [
   {
     announceId: 'ann-001',
-    title: '가챠맵 v1.2 업데이트 안내',
+    title: '가챠비 v1.2 업데이트 안내',
     content:
       '신규 매장 검색 필터와 즐겨찾기 정렬 기능이 추가되었습니다. 자세한 내용은 본문을 확인해주세요.',
     isActive: true,

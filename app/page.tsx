@@ -7,7 +7,7 @@ import { useSession } from '@/lib/auth/SessionProvider';
 import type { AdminRole } from '@/types/admin.types';
 
 /**
- * 역할별 첫 화면 (gotcha-map-policy §4.1).
+ * 역할별 첫 화면 (gachavi-policy §4.1).
  * - admin: 권한·감사 책임자 → 감사 로그
  * - staff: 중앙 운영(콘텐츠·문의·회원) → 제품
  * - member: 매장 점주 → 내 매장

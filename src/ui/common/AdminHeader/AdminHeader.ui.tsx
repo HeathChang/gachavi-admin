@@ -8,7 +8,7 @@ export function AdminHeader({ user, onChangePassword, onLogout }: AdminHeaderPro
   return (
     <header className="flex h-14 items-center justify-between border-b border-admin-border bg-admin-surface px-6">
       <Heading as="h2" size="lg">
-        GachaMap Admin
+        Gachavi Admin
       </Heading>
       <Flex align="center" gap="3">
         <Badge variant="info" size="sm">
