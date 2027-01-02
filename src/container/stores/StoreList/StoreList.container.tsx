@@ -1,12 +1,11 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { Button, Heading, Input, Modal, Stack, Text } from 'null_ong2-design-system';
+import { Button, Heading, Input, Modal, Pagination, Stack, Text } from 'null_ong2-design-system';
 import type { AdminStore } from '@/types/store.types';
 import { StoreTable } from '@/ui/stores/StoreTable/StoreTable.ui';
 import { StoreForm } from '@/ui/stores/StoreForm/StoreForm.ui';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { BulkImportButton } from '@/container/common/BulkImport/BulkImport.container';
 import { useStoreList } from './useStoreList';
 

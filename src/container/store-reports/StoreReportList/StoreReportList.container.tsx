@@ -2,12 +2,11 @@
 
 import { useState } from 'react';
 import dayjs from 'dayjs';
-import { Button, Heading, Modal, Stack, Text, useToast } from 'null_ong2-design-system';
+import { Button, Heading, Modal, Pagination, Stack, Text, useToast } from 'null_ong2-design-system';
 import { listStoreReports, resolveStoreReport } from '@/api/admin/community.api';
 import { useResolveList } from '@/lib/hooks/useResolveList';
 import type { AdminStoreReport, ResolveStatus, ResolveStoreReportPayload } from '@/types/community.types';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { StatusTabs } from '@/ui/common/StatusTabs/StatusTabs.ui';
 import { StoreReportResolveForm } from '@/ui/store-reports/StoreReportResolveForm/StoreReportResolveForm.ui';
 import {

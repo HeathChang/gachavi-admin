@@ -3,14 +3,25 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import dayjs from 'dayjs';
-import { Alert, Button, Heading, Input, Label, Modal, Select, Stack, Text, useToast } from 'null_ong2-design-system';
+import {
+  Alert,
+  Button,
+  Heading,
+  Input,
+  Label,
+  Modal,
+  Pagination,
+  Select,
+  Stack,
+  Text,
+  useToast,
+} from 'null_ong2-design-system';
 import { listOwnerApplications, resolveOwnerApplication } from '@/api/admin/community.api';
 import { listAdminStores } from '@/api/admin/stores.api';
 import { usePaginatedSearch } from '@/lib/hooks/usePaginatedSearch';
 import { useResolveList } from '@/lib/hooks/useResolveList';
 import type { OwnerAccount, OwnerApplication, ResolveStatus } from '@/types/community.types';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { StatusTabs } from '@/ui/common/StatusTabs/StatusTabs.ui';
 import { RESOLVE_STATUS_OPTIONS } from '@/ui/store-reports/StoreReportResolveForm/storeReport.constants';
 

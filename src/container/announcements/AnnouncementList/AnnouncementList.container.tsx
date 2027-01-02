@@ -1,10 +1,18 @@
 'use client';
 
-import { Button, Heading, Input, Modal, Select, Stack, Text } from 'null_ong2-design-system';
+import {
+  Button,
+  Heading,
+  Input,
+  Modal,
+  Pagination,
+  Select,
+  Stack,
+  Text,
+} from 'null_ong2-design-system';
 import { AnnouncementTable } from '@/ui/announcements/AnnouncementTable/AnnouncementTable.ui';
 import { AnnouncementForm } from '@/ui/announcements/AnnouncementForm/AnnouncementForm.ui';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { useAnnouncementList, type ActiveFilter } from './useAnnouncementList';
 
 const ACTIVE_FILTER_OPTIONS: ReadonlyArray<{ value: ActiveFilter; label: string }> = [

@@ -1,11 +1,19 @@
 'use client';
 
-import { Button, Heading, Input, Modal, Select, Stack, Text } from 'null_ong2-design-system';
+import {
+  Button,
+  Heading,
+  Input,
+  Modal,
+  Pagination,
+  Select,
+  Stack,
+  Text,
+} from 'null_ong2-design-system';
 import { AdminUserTable } from '@/ui/admins/AdminUserTable/AdminUserTable.ui';
 import { AdminUserForm } from '@/ui/admins/AdminUserForm/AdminUserForm.ui';
 import { PasswordResetForm } from '@/ui/admins/PasswordResetForm/PasswordResetForm.ui';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { useAdminUserList, type AdminRoleFilter } from './useAdminUserList';
 
 const ROLE_FILTER_OPTIONS: ReadonlyArray<{ value: AdminRoleFilter; label: string }> = [

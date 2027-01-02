@@ -1,6 +1,16 @@
 'use client';
 
-import { Alert, Button, Heading, Input, Modal, Spinner, Stack, Text } from 'null_ong2-design-system';
+import {
+  Alert,
+  Button,
+  Heading,
+  Input,
+  Modal,
+  Pagination,
+  Spinner,
+  Stack,
+  Text,
+} from 'null_ong2-design-system';
 import clsx from 'clsx';
 import { InquiryTable } from '@/ui/inquiries/InquiryTable/InquiryTable.ui';
 import { InquiryAnswerForm } from '@/ui/inquiries/InquiryAnswerForm/InquiryAnswerForm.ui';
@@ -91,10 +101,6 @@ export function InquiryListContainer() {
     isSaving,
   } = useInquiryList();
 
-  const lastPage = Math.max(1, Math.ceil(total / pageSize));
-  const rangeStart = total === 0 ? 0 : (page - 1) * pageSize + 1;
-  const rangeEnd = Math.min(page * pageSize, total);
-
   return (
     <Stack spacing="lg">
       <Stack spacing="2">
@@ -169,35 +175,7 @@ export function InquiryListContainer() {
             selectedInquiryId={selected?.inquiryId ?? null}
           />
 
-          {/* 페이지네이션 */}
-          <div className="flex items-center justify-between">
-            <Text size="sm" color="muted">
-              {total === 0
-                ? '결과 없음'
-                : `${rangeStart}–${rangeEnd} / 총 ${total}건`}
-            </Text>
-            <div className="flex items-center gap-2">
-              <Button
-                variant="ghost"
-                size="sm"
-                disabled={page <= 1}
-                onClick={() => setPage(Math.max(1, page - 1))}
-              >
-                이전
-              </Button>
-              <Text size="sm" color="muted">
-                {page} / {lastPage}
-              </Text>
-              <Button
-                variant="ghost"
-                size="sm"
-                disabled={page >= lastPage}
-                onClick={() => setPage(Math.min(lastPage, page + 1))}
-              >
-                다음
-              </Button>
-            </div>
-          </div>
+          <Pagination page={page} pageSize={pageSize} total={total} onPageChange={setPage} />
         </>
       )}
 
