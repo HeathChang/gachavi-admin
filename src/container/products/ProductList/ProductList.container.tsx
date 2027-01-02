@@ -1,10 +1,18 @@
 'use client';
 
-import { Button, Heading, Input, Modal, Spinner, Stack, Text } from 'null_ong2-design-system';
+import {
+  Button,
+  Heading,
+  Input,
+  Modal,
+  Pagination,
+  Spinner,
+  Stack,
+  Text,
+} from 'null_ong2-design-system';
 import { ProductTable } from '@/ui/products/ProductTable/ProductTable.ui';
 import { ProductForm } from '@/ui/products/ProductForm/ProductForm.ui';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { BulkImportButton } from '@/container/common/BulkImport/BulkImport.container';
 import { useProductList } from './useProductList';
 

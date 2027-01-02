@@ -1,7 +1,7 @@
 'use client';
 
 import dayjs from 'dayjs';
-import { Badge, Button, Heading, Stack, Text, useToast } from 'null_ong2-design-system';
+import { Badge, Button, Heading, Pagination, Stack, Text, useToast } from 'null_ong2-design-system';
 import { listContentReports, resolveContentReport } from '@/api/admin/community.api';
 import { useResolveList } from '@/lib/hooks/useResolveList';
 import type {
@@ -11,7 +11,6 @@ import type {
   ContentTargetType,
 } from '@/types/community.types';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { PhotoStrip } from '@/ui/common/PhotoStrip/PhotoStrip.ui';
 import { StatusTabs } from '@/ui/common/StatusTabs/StatusTabs.ui';
 

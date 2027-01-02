@@ -1,7 +1,7 @@
 'use client';
 
 import dayjs from 'dayjs';
-import { Heading, Modal, Select, Stack, Text } from 'null_ong2-design-system';
+import { Heading, Modal, Pagination, Select, Stack, Text } from 'null_ong2-design-system';
 import { AuditLogTable } from '@/ui/audit-logs/AuditLogTable/AuditLogTable.ui';
 import {
   AUDIT_ACTION_OPTIONS,
@@ -9,7 +9,6 @@ import {
   actionLabel,
 } from '@/ui/audit-logs/auditLog.constants';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { useAuditLogList } from './useAuditLogList';
 
 export function AuditLogListContainer() {

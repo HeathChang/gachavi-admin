@@ -1,10 +1,9 @@
 'use client';
 
-import { Button, Heading, Input, Modal, Stack, Text } from 'null_ong2-design-system';
+import { Button, Heading, Input, Modal, Pagination, Stack, Text } from 'null_ong2-design-system';
 import { TagTable } from '@/ui/tags/TagTable/TagTable.ui';
 import { TagForm } from '@/ui/tags/TagForm/TagForm.ui';
 import { ListStateView } from '@/ui/common/ListStateView/ListStateView.ui';
-import { Pagination } from '@/ui/common/Pagination/Pagination.ui';
 import { useTagList } from './useTagList';
 
 export function TagListContainer() {
